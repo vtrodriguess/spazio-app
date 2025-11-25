@@ -58,14 +58,18 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_columnWeight="1"
-            android:text="Cadastrar Serviço" />
+            android:text="Cadastrar Serviço"
+            android:textColor="#3F51B5"
+            android:backgroundTint="#F3F4F6"/>
 
         <Button
             android:id="@+id/btn_meus_servicos"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_columnWeight="1"
-            android:text="Meus Serviços" />
+            android:text="Meus Serviços"
+            android:textColor="#3F51B5"
+            android:backgroundTint="#F3F4F6"/>
 
         <Button
             android:id="@+id/btn_solicitacoes"
@@ -79,14 +83,18 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_columnWeight="1"
-            android:text="Agendamentos" />
+            android:text="Agendamentos"
+            android:textColor="#3F51B5"
+            android:backgroundTint="#F3F4F6"/>
 
         <Button
             android:id="@+id/btn_reclame"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_columnWeight="1"
-            android:text="Reclame Aqui" />
+            android:text="Reclame Aqui"
+            android:textColor="#3F51B5"
+            android:backgroundTint="#F3F4F6"/>
 
     </GridLayout>
 

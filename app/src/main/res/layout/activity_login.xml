@@ -69,8 +69,8 @@
         android:text="Cadastre-se"
         android:textSize="16sp"
         android:padding="10dp"
-        android:backgroundTint="#BA68C8"
-        android:textColor="#FFFFFF"
+        android:textColor="#3F51B5"
+        android:backgroundTint="#F3F4F6"
         android:layout_gravity="center"
         android:layout_marginTop="8dp" />
 

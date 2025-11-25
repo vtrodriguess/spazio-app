@@ -63,7 +63,7 @@
             android:layout_columnWeight="1"
             android:text="Solicitações"
             android:textColor="#3F51B5"
-            android:backgroundTint="#F2F2F2" />
+            android:backgroundTint="#F3F4F6" />
 
         <Button
             android:id="@+id/btn_agendamentos"
@@ -72,7 +72,7 @@
             android:layout_columnWeight="1"
             android:text="Agendamentos"
             android:textColor="#3F51B5"
-            android:backgroundTint="#F2F2F2" />
+            android:backgroundTint="#F3F4F6" />
 
         <Button
             android:id="@+id/btn_prestadores"
@@ -81,7 +81,7 @@
             android:layout_columnWeight="1"
             android:text="Prestadores"
             android:textColor="#3F51B5"
-            android:backgroundTint="#F2F2F2" />
+            android:backgroundTint="#F3F4F6" />
 
         <Button
             android:id="@+id/btn_moradores"
@@ -90,7 +90,7 @@
             android:layout_columnWeight="1"
             android:text="Moradores"
             android:textColor="#3F51B5"
-            android:backgroundTint="#F2F2F2" />
+            android:backgroundTint="#F3F4F6" />
 
         <Button
             android:id="@+id/btn_cadastrar_servicos"
@@ -99,7 +99,7 @@
             android:layout_columnWeight="1"
             android:text="Cadastrar Serviços"
             android:textColor="#3F51B5"
-            android:backgroundTint="#F2F2F2" />
+            android:backgroundTint="#F3F4F6" />
 
         <Button
             android:id="@+id/btn_servicos"
@@ -108,7 +108,7 @@
             android:layout_columnWeight="1"
             android:text="Serviços"
             android:textColor="#3F51B5"
-            android:backgroundTint="#F2F2F2" />
+            android:backgroundTint="#F3F4F6" />
 
     </GridLayout>
 
