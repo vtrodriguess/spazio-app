@@ -1,9 +1,11 @@
 package com.example.spazio;
 
+import android.content.Intent;
 import android.graphics.Color;
 import android.os.Build;
 import android.os.Bundle;
 import android.view.View;
+import android.widget.Button;
 import android.widget.LinearLayout;
 
 import androidx.activity.EdgeToEdge;
@@ -32,6 +34,14 @@ public class MoradorActivity extends AppCompatActivity {
             getWindow().setStatusBarColor(Color.WHITE);
             getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
         }
+
+        Button btnAgendar = findViewById(R.id.btn_agendar);
+
+        btnAgendar.setOnClickListener(v -> {
+            Intent intent = new Intent(MoradorActivity.this, AgendarServicoActivity.class);
+            startActivity(intent);
+    });
+
     }
 
     private int getStatusBarHeight() {

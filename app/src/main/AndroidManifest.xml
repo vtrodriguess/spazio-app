@@ -15,6 +15,9 @@
         android:theme="@style/Theme.Spazio"
         android:usesCleartextTraffic="true">
         <activity
+            android:name=".AgendarServicoActivity"
+            android:exported="false" />
+        <activity
             android:name=".AdminCadastrarServicoActivity"
             android:exported="false" />
         <activity
