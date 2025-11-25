@@ -1,0 +1,67 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="32dp"
+    android:background="@drawable/bg_gradient">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cadastrar Serviço"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="24dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp"
+        android:background="@android:color/white">
+
+        <AutoCompleteTextView
+            android:id="@+id/autoServico"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Selecione um serviço"
+            android:padding="14dp"
+            android:textColor="#000000"
+            android:textColorHint="#888888"
+            android:inputType="text" />
+
+        <ImageButton
+            android:id="@+id/btnMostrarLista"
+            android:layout_width="48dp"
+            android:layout_height="match_parent"
+            android:src="@android:drawable/arrow_down_float"
+            android:background="@android:color/transparent"
+            android:contentDescription="Mostrar lista" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/edtValor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Valor do serviço"
+        android:padding="14dp"
+        android:background="@android:color/white"
+        android:textColor="#000000"
+        android:textColorHint="#888888"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnCadastrarServico"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cadastrar"
+        android:backgroundTint="#00C853"
+        android:textColor="#FFFFFF"
+        android:padding="12dp" />
+</LinearLayout>

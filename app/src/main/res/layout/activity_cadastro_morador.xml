@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="32dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cadastro de Morador"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="24dp" />
+
+        <EditText
+            android:id="@+id/edtNome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nome"
+            android:background="@drawable/bg_edit"
+            android:padding="14dp"
+            android:textColor="#000"
+            android:textColorHint="#1A237E"
+            android:layout_marginBottom="14dp"/>
+
+        <EditText
+            android:id="@+id/edtEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Email"
+            android:background="@drawable/bg_edit"
+            android:padding="14dp"
+            android:textColor="#000"
+            android:textColorHint="#1A237E"
+            android:layout_marginBottom="14dp"/>
+
+        <EditText
+            android:id="@+id/edtSenha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Senha"
+            android:inputType="textPassword"
+            android:background="@drawable/bg_edit"
+            android:padding="14dp"
+            android:textColor="#000"
+            android:textColorHint="#1A237E"
+            android:layout_marginBottom="14dp"/>
+
+        <EditText
+            android:id="@+id/edtIdade"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Idade"
+            android:inputType="number"
+            android:background="@drawable/bg_edit"
+            android:padding="14dp"
+            android:textColor="#000"
+            android:textColorHint="#1A237E"
+            android:layout_marginBottom="14dp"/>
+
+        <EditText
+            android:id="@+id/edtCelular"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Celular"
+            android:inputType="phone"
+            android:background="@drawable/bg_edit"
+            android:padding="14dp"
+            android:textColor="#000"
+            android:textColorHint="#1A237E"
+            android:layout_marginBottom="14dp"/>
+
+        <EditText
+            android:id="@+id/edtCpf"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="CPF"
+            android:inputType="number"
+            android:background="@drawable/bg_edit"
+            android:padding="14dp"
+            android:textColor="#000"
+            android:textColorHint="#1A237E"
+            android:layout_marginBottom="14dp"/>
+
+        <EditText
+            android:id="@+id/edtBloco"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Bloco"
+            android:background="@drawable/bg_edit"
+            android:padding="14dp"
+            android:textColor="#000"
+            android:textColorHint="#1A237E"
+            android:layout_marginBottom="14dp"/>
+
+        <EditText
+            android:id="@+id/edtApartamento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Apartamento"
+            android:inputType="number"
+            android:background="@drawable/bg_edit"
+            android:padding="14dp"
+            android:textColor="#000"
+            android:textColorHint="#1A237E"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnFinalizarCadastroMorador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cadastrar"
+            android:textColor="#FFF"
+            android:backgroundTint="#6A1B9A"
+            android:padding="14dp"
+            android:textSize="16sp"/>
+    </LinearLayout>
+</ScrollView>
